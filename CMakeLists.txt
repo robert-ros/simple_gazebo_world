@@ -15,7 +15,6 @@ install(
 )
 
 # Registrar hooks de entorno
-ament_environment_hooks("${CMAKE_CURRENT_SOURCE_DIR}/env-hooks/simple_gazebo_world.dsv.in")
 ament_environment_hooks("${CMAKE_CURRENT_SOURCE_DIR}/env-hooks/simple_gazebo_world.sh.in")
 
 # Declarar paquete ament

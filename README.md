@@ -4,13 +4,14 @@ This package provides an example of setting up a Gazebo Sim Harmonic world with 
 
 Clone repository:
 ```
-mkdir ~/ros2_ws/src && cd ~/ros2_ws
+mkdir -p ~/ros2_ws/src && cd ~/ros2_ws/src
 git clone https://github.com/robert-ros/simple_gazebo_world.git
 ```
 
 Build:
 
 ```
+cd ~/ros2_ws
 colcon build --symlink-install
 source  install/setup.bash
 ```
